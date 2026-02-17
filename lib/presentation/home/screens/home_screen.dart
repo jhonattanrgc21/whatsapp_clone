@@ -39,10 +39,28 @@ class _HomeScreenState extends State<HomeScreen>
             onPressed: () {},
             color: iconColorAndAppBarTitle,
           ),
-          IconButton(
-            icon: const Icon(Icons.more_vert),
-            onPressed: () {},
-            color: iconColorAndAppBarTitle,
+          PopupMenuButton(
+            onSelected: (value) => debugPrint('Selected: $value'),
+            itemBuilder: (context) => [
+              const PopupMenuItem(value: 'new_group', child: Text('New Group')),
+              const PopupMenuItem(
+                value: 'new_broadcast',
+                child: Text('New Broadcast'),
+              ),
+              const PopupMenuItem(
+                value: 'linked_devices',
+                child: Text('Linked Devices'),
+              ),
+              const PopupMenuItem(
+                value: 'whatsapp_web',
+                child: Text('Whatsapp Web'),
+              ),
+              const PopupMenuItem(
+                value: 'starred_messages',
+                child: Text('Starred Messages'),
+              ),
+              const PopupMenuItem(value: 'settings', child: Text('Settings')),
+            ],
           ),
         ],
         bottom: TabBar(
