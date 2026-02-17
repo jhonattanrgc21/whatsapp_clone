@@ -12,6 +12,10 @@ class CustomTheme {
         foregroundColor: colorScheme.onPrimary,
       ),
       hintColor: colorScheme.secondary,
+      floatingActionButtonTheme: FloatingActionButtonThemeData(
+        backgroundColor: colorScheme.primary,
+        foregroundColor: colorScheme.onPrimary,
+      ),
     );
   }
 }

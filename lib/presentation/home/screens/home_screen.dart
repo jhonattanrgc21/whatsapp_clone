@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:whatsapp_clone/presentation/presentation.dart';
 
 final iconColorAndAppBarTitle = Colors.white;
 
@@ -81,9 +82,9 @@ class _HomeScreenState extends State<HomeScreen>
         controller: _tabController,
         children: [
           Center(child: Text('Camera Screen')),
-          Center(child: Text('Chats Screen')),
-          Center(child: Text('Status Screen')),
-          Center(child: Text('Calls Screen')),
+          ChatsScreen(),
+          StatusScreen(),
+          CallsScreen(),
         ],
       ),
     );
