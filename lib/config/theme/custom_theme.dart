@@ -6,6 +6,7 @@ class CustomTheme {
     final colorScheme = ColorScheme.fromSeed(seedColor: seedColor);
 
     return ThemeData.from(colorScheme: colorScheme, useMaterial3: true).copyWith(
+      textTheme: ThemeData.light().textTheme.apply(fontFamily: 'OpenSans'),
       primaryColor: colorScheme.primary,
       appBarTheme: AppBarTheme(
         backgroundColor: colorScheme.primary,

@@ -65,9 +65,9 @@ class _HomeScreenState extends State<HomeScreen>
           ),
         ],
         bottom: TabBar(
-          labelStyle: const TextStyle(fontWeight: FontWeight.w500),
+          labelStyle: const TextStyle(fontWeight: FontWeight.w600),
           labelColor: iconColorAndAppBarTitle,
-          unselectedLabelColor: Colors.grey[300],
+          unselectedLabelColor: Colors.grey[400],
           indicatorColor: iconColorAndAppBarTitle,
           tabs: [
             Tab(icon: Icon(Icons.camera_alt)),
