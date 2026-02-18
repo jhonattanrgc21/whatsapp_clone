@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:whatsapp_clone/config/config.dart';
-import 'package:whatsapp_clone/presentation/presentation.dart';
 
 void main() {
   runApp(const MainApp());
@@ -11,10 +10,10 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       theme: CustomTheme.buildTheme(),
-      home: const HomeScreen()
+      routerConfig: routes,
     );
   }
 }

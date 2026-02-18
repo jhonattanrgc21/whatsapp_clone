@@ -4,6 +4,8 @@ import 'package:whatsapp_clone/presentation/presentation.dart';
 final iconColorAndAppBarTitle = Colors.white;
 
 class HomeScreen extends StatefulWidget {
+  static const String name = 'home';
+
   const HomeScreen({super.key});
 
   @override
@@ -82,9 +84,9 @@ class _HomeScreenState extends State<HomeScreen>
         controller: _tabController,
         children: [
           Center(child: Text('Camera Screen')),
-          ChatsScreen(),
-          StatusScreen(),
-          CallsScreen(),
+          ChatsPage(),
+          StatusPage(),
+          CallsPage(),
         ],
       ),
     );

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class CallsScreen extends StatelessWidget {
-  const CallsScreen({super.key});
+class CallsPage extends StatelessWidget {
+  const CallsPage({super.key});
 
   @override
   Widget build(BuildContext context) {

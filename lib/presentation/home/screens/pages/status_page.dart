@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class StatusScreen extends StatelessWidget {
-  const StatusScreen({super.key});
+class StatusPage extends StatelessWidget {
+  const StatusPage({super.key});
 
   @override
   Widget build(BuildContext context) {
